@@ -1,0 +1,46 @@
+{
+  "id": "createSQL/index.html",
+  "name": "CreateSQL",
+  "short_name": "CreateSQL",
+  "description": "Aplicación para convertir datos de excel en tablas de SQL Server.",
+  "start_url": "/CreateSQL/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#27A44D",
+  "orientation": "portrait",
+  "lang": "es-CO",
+  "scope": "/CreateSQL",
+  "icons": [
+    {
+      "src": "favicons/createSQL-96.png",
+      "type": "image/png",
+      "sizes": "96x96"
+    },
+    {
+      "src": "favicons/createSQL-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "favicons/createSQL-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/mobile-home.png",
+      "sizes": "360x720",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Inicio en móvil"
+    },
+    {
+      "src": "screenshots/desktop-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Inicio en escritorio"
+    }
+  ]
+}
