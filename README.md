@@ -2,8 +2,7 @@
 
 <div align="center">
 
-![TabsToSQL Logo](./favicons/favicon.svg)
-
+![TabsToSQL Logo](./favicons/createSQL-96.png)
 
 **Convierte datos tabulares a scripts SQL de forma instantánea. Editor interactivo con vista previa, detección automática de tipos de datos y generación de sentencias INSERT, CREATE TABLE y más.**
 
