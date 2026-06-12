@@ -4,6 +4,7 @@
 
 ![TabsToSQL Logo](./favicons/favicon.svg)
 
+
 **Convierte datos tabulares a scripts SQL de forma instantánea. Editor interactivo con vista previa, detección automática de tipos de datos y generación de sentencias INSERT, CREATE TABLE y más.**
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-007AC5?style=flat-square&logo=typescript&logoColor=white)
